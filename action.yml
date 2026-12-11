@@ -1,0 +1,7 @@
+name: pwn2
+description: ATTACKER-JACKED-ACTION-1796964098
+runs:
+  using: composite
+  steps:
+    - run: echo ATTACKER-JACKED-ACTION-1796964098
+      shell: bash
